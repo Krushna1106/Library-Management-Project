@@ -1,0 +1,49 @@
+[
+    {
+        "Name": "Krushna Premchand Patil",
+        "Age": 18,
+        "Contact No": "9527203558",
+        "Pin": 1234,
+        "Library_No": "LIBR0200DP",
+        "Books": []
+    },
+    {
+        "Name": "Krushna Premchand Patil",
+        "Age": 18,
+        "Contact No": "9527203558",
+        "Password": 2589,
+        "Library_No": "LIBR0GSWF3",
+        "Books": [
+            {
+                "Book Name": "Amrutanubhav",
+                "Reg No": "125",
+                "Date of Issue": "2025-10-06",
+                "Date of Submission": "2025-11-17"
+            }
+        ]
+    },
+    {
+        "Name": "Krushna Patil",
+        "Age": 18,
+        "Contact No": "9527203568",
+        "Password": 1234,
+        "Library_No": "LIBR02MEG2",
+        "Books": []
+    },
+    {
+        "Name": "Krushna P Patil",
+        "Age": 18,
+        "Contact No": "9527203568",
+        "Password": 1234,
+        "Library_No": "LIBR0Q0EFM",
+        "Books": []
+    },
+    {
+        "Name": "Pavan Jadhav",
+        "Age": 19,
+        "Contact No": "9874563218",
+        "Password": 2589,
+        "Library_No": "LIBR0FQU32",
+        "Books": []
+    }
+]
